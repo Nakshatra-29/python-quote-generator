@@ -1,0 +1,46 @@
+"""
+Quote Generator
+---------------
+Stores 10 motivational quotes in a list and displays
+one random quote each time the script is run.
+
+Run with:  python quote_generator.py
+"""
+
+import random  # built-in module for random choices
+
+# A list of 10 motivational quotes (each one is a string)
+QUOTES = [
+    "Small steps every day add up to big results.",
+    "You don't have to be perfect to make progress.",
+    "Every expert was once a beginner.",
+    "Mistakes are proof that you are trying.",
+    "Start where you are, use what you have, do what you can.",
+    "Discipline today creates freedom tomorrow.",
+    "Don't wish for it. Work for it.",
+    "Your only limit is the effort you refuse to give.",
+    "Consistency beats motivation every time.",
+    "One more bug fixed is one step closer to better code.",
+]
+
+
+def get_random_quote():
+    """
+    Pick one quote at random from the QUOTES list
+    and return it as a string.
+    """
+    return random.choice(QUOTES)
+
+
+def main():
+    """Print a header and a randomly chosen quote."""
+    print("=" * 50)
+    print("          Your Quote of the Moment")
+    print("=" * 50)
+    print(f'\n  "{get_random_quote()}"\n')
+    print("=" * 50)
+
+
+# Run main() only when this file is executed directly.
+if __name__ == "__main__":
+    main()
